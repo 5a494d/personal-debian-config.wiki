@@ -16,8 +16,12 @@ And initialize with
 ## Install network gui tool
 `# apt install wicd`
 
+
+## Additional xterm tools
+`# apt install xtermcontrol xtermset`
+
 ## Some tools
-`# apt install suckless-tools curl git apt-transport-https software-properties-common`
+`# apt install keychain suckless-tools curl git apt-transport-https software-properties-common`
 
 ## Media tools
 `# apt install vlc udisks2 doublecmd-qt`
