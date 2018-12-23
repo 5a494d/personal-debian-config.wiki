@@ -19,13 +19,14 @@ And initialize with
 ## Some tools
 `# apt install suckless-tools curl git apt-transport-https software-properties-common`
 
-
 ## Media tools
-`# apt install vlc`
+`# apt install vlc udisks2 doublecmd-qt`
 
 ## Install additional packages by web
 
 1. [Sublime text](https://www.sublimetext.com/docs/3/linux_repositories.html#apt)
+2. [PHP 7.2](https://www.jesusamieiro.com/install-php-7-2-on-debian-9/)
+3. [Docker CE](https://docs.docker.com/install/linux/docker-ce/debian/)
 
 
 
