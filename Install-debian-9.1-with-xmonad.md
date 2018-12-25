@@ -21,7 +21,7 @@ And initialize with
 `# apt install xtermcontrol xtermset`
 
 ## Some tools
-`# apt install keychain suckless-tools curl git apt-transport-https software-properties-common`
+`# apt install keychain suckless-tools curl git apt-transport-https software-properties-common dirmngr`
 
 ## Media tools
 `# apt install vlc udisks2 doublecmd-qt`
@@ -31,6 +31,8 @@ And initialize with
 1. [Sublime text](https://www.sublimetext.com/docs/3/linux_repositories.html#apt)
 2. [PHP 7.2](https://www.jesusamieiro.com/install-php-7-2-on-debian-9/)
 3. [Docker CE](https://docs.docker.com/install/linux/docker-ce/debian/)
+4. [Java 8](https://tecadmin.net/install-java-8-on-debian/)
+5. [Android Studio](https://developer.android.com/studio/)
 
 
 
