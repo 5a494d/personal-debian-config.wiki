@@ -13,6 +13,9 @@ And initialize with
 ## Install sound support for alsa not pulseaudio
 `# apt install alsa-utils alsa-tools`
 
+## Multiple screen tools
+`# apt install arandr`
+
 ## Install network gui tool
 `# apt install wicd`
 
@@ -30,9 +33,10 @@ And initialize with
 
 1. [Sublime text](https://www.sublimetext.com/docs/3/linux_repositories.html#apt)
 2. [PHP 7.2](https://www.jesusamieiro.com/install-php-7-2-on-debian-9/)
-3. [Docker CE](https://docs.docker.com/install/linux/docker-ce/debian/)
-4. [Java 8](https://tecadmin.net/install-java-8-on-debian/)
-5. [Android Studio](https://developer.android.com/studio/)
+3. [PHP 7.3](https://www.jesusamieiro.com/install-php-7-3-on-debian-9/)
+4. [Docker CE](https://docs.docker.com/install/linux/docker-ce/debian/)
+5. [Java 8](https://tecadmin.net/install-java-8-on-debian/)
+6. [Android Studio](https://developer.android.com/studio/)
 
 
 
