@@ -19,6 +19,8 @@ And initialize with
 ## Install network gui tool
 `# apt install wicd`
 
+## Mysql Tools
+`# apt install mysql-workbench`
 
 ## Additional xterm tools
 `# apt install xtermcontrol xtermset`
@@ -34,6 +36,7 @@ And initialize with
 1. [Sublime text](https://www.sublimetext.com/docs/3/linux_repositories.html#apt)
 2. [PHP 7.2](https://www.jesusamieiro.com/install-php-7-2-on-debian-9/)
 3. [PHP 7.3](https://www.jesusamieiro.com/install-php-7-3-on-debian-9/)
+4. [MariaDB](https://www.linode.com/docs/databases/mariadb/mariadb-setup-debian/)
 4. [Docker CE](https://docs.docker.com/install/linux/docker-ce/debian/)
 5. [Java 8](https://tecadmin.net/install-java-8-on-debian/)
 6. [Android Studio](https://developer.android.com/studio/)
