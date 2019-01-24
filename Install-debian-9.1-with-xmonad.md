@@ -26,7 +26,7 @@ And initialize with
 `# apt install xtermcontrol xtermset`
 
 ## Some tools
-`# apt install keychain suckless-tools curl git apt-transport-https software-properties-common dirmngr`
+`# apt install keychain suckless-tools curl git apt-transport-https software-properties-common dirmngr zip unzip`
 
 ## Media tools
 `# apt install vlc udisks2 doublecmd-qt`
