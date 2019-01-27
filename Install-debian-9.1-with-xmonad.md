@@ -11,7 +11,7 @@ And initialize with
 `$ startx`
 
 ## Install sound support for alsa not pulseaudio
-`# apt install alsa-utils alsa-tools`
+`# apt install alsa-utils alsa-tools alsa-base`
 
 ## Multiple screen tools
 `# apt install arandr`
@@ -26,7 +26,7 @@ And initialize with
 `# apt install xtermcontrol xtermset`
 
 ## Some tools
-`# apt install deluge gpicview comix scrot keychain suckless-tools curl git apt-transport-https software-properties-common dirmngr zip unzip`
+`# apt install deluge gpicview comix scrot keychain suckless-tools curl git apt-transport-https software-properties-common dirmngr zip unzip rar unrar youtube-dl`
 
 ## Media tools
 `# apt install vlc udisks2 doublecmd-qt`
